@@ -44,6 +44,21 @@
           "createdAt": 1798782983143
         }
       ]
+    },
+    {
+      "id": "smycoqxp2",
+      "title": "مسلسل بيت بابا 2",
+      "type": "مسلسل",
+      "poster": "posters/demo-series.svg",
+      "description": "",
+      "createdAt": 1798789371158,
+      "episodes": [
+        {
+          "title": "الحلقة 24",
+          "embed": "https://mp4plus.org/embed-1kmivlrwlt4s.html",
+          "createdAt": 1798789371158
+        }
+      ]
     }
   ]
 }
